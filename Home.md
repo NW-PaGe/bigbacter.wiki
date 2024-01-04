@@ -1,5 +1,3 @@
-## Introduction
-
 BigBacter is a pipeline aimed at simplifying bacterial genomic surviellance. 
 This is accomplished by:
 1) pre-clustering isolates into closely related subtypes prior to phylogenetic analysis
