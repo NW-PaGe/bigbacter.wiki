@@ -1,5 +1,4 @@
-BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance. \
-This is accomplished by:
+BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance. This is accomplished by:
 1) pre-clustering isolates into closely related subtypes prior to phylogenetic analysis
 2) automatically selecting and archiving subtype-specific reference genomes for SNP analysis
 3) identifying and excluding low quality samples
