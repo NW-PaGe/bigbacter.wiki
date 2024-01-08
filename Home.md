@@ -13,4 +13,4 @@ It is best practice to run samples through a generic bacterial analysis pipeline
 3) A high quality assembly (multiple contigs ok).
 4) A PopPUNK database for the species of interest.
 
-The name BigBacter is a play on the term "Big Brother" - because it's a surveillance pipeline for bacteria...get it!? 🙃
+The name "BigBacter" is a play on the term "Big Brother" - because it's a surveillance pipeline for bacteria...get it!? 🙃
