@@ -1,7 +1,7 @@
 # BigBacter
 BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance. 
 
-## Usage Guides
+## Usage Instructions
 1) [Quick Start]()
-2) [Full Guide]()
+2) [Full Instructions]()
 
