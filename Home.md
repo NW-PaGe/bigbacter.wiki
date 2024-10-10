@@ -1,14 +1,7 @@
-BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance. This is accomplished by:
-1) pre-clustering isolates into closely related subtypes prior to phylogenetic analysis
-2) automatically selecting and archiving cluster-specific reference genomes for SNP analysis
-3) identifying and excluding low quality samples
-4) archiving samples and automatically including them when samples from the same cluster are identified
-5) re-using archived alignment files, thus greatly increasing the speed of SNP analysis
-6) automatically generating figures needed for phylogenetic analysis (i.e., trees and SNP matrices)
+# BigBacter
+BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance. 
 
-It is best practice to run samples through a general bacterial analysis pipeline, such as [PHoeNIx](https://github.com/CDCgov/phoenix), [Bactopia](https://github.com/bactopia/bactopia), or [TheiaProk](https://github.com/theiagen/public_health_bioinformatics), prior to running BigBacter. This will provide an initial quality check and generate the necessary input files (taxonomic classification and a high quality assembly). BigBacter also requires a species-specific PopPUNK [database](https://www.bacpop.org/poppunk/). If a PopPUNK database does not exist for the species of interest it can be created following the instructions provided [here](https://poppunk.readthedocs.io/en/latest/index.html). A summary of the required inputs is provided below:
-1) Species-level classification.
-2) A high-quality assembly (multiple contigs ok).
-3) A PopPUNK database for the species of interest.
+## Usage Guides
+1) [Quick Start]()
+2) [Full Guide]()
 
-The name "BigBacter" is a play on the term "Big Brother" - because it's a surveillance pipeline for bacteria...get it!? 🙃
