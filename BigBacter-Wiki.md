@@ -1,4 +1,4 @@
-Welcome to the BigBacter wiki!
+# Welcome to the BigBacter wiki!
 
 ## What is BigBacter:
 BigBacter is a pipeline aimed at simplifying bacterial genomic surveillance.
